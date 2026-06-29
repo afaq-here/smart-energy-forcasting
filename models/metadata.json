@@ -1,0 +1,84 @@
+{
+    "LightGBM (1h)": {
+        "training_date": "2026-06-22T01:25:20.819497",
+        "features": [
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos",
+            "month_sin",
+            "month_cos",
+            "is_weekend",
+            "temperature",
+            "humidity",
+            "lag_24h",
+            "lag_7d",
+            "lag_1h",
+            "rolling_mean_24h"
+        ],
+        "horizon": "1h",
+        "feature_importance": {
+            "hour_sin": 603.0,
+            "hour_cos": 516.0,
+            "day_sin": 356.0,
+            "day_cos": 315.0,
+            "month_sin": 180.0,
+            "month_cos": 222.0,
+            "is_weekend": 14.0,
+            "temperature": 837.0,
+            "humidity": 600.0,
+            "lag_24h": 673.0,
+            "lag_7d": 673.0,
+            "lag_1h": 888.0,
+            "rolling_mean_24h": 962.0
+        },
+        "metrics": {
+            "RMSE": 32.06435963229109,
+            "MAE": 19.402303278487267,
+            "MAPE": 19.924234583996192,
+            "Accuracy": 80.0757654160038,
+            "R2": 0.5389035584061357,
+            "Latency_Mean_ms": 0.6708800001069903,
+            "Latency_P95_ms": 0.7720449968473986
+        }
+    },
+    "LightGBM (1d)": {
+        "training_date": "2026-06-22T01:25:20.899097",
+        "features": [
+            "hour_sin",
+            "hour_cos",
+            "day_sin",
+            "day_cos",
+            "month_sin",
+            "month_cos",
+            "is_weekend",
+            "temperature",
+            "humidity",
+            "lag_24h",
+            "lag_7d"
+        ],
+        "horizon": "1d",
+        "feature_importance": {
+            "hour_sin": 224.0,
+            "hour_cos": 208.0,
+            "day_sin": 137.0,
+            "day_cos": 160.0,
+            "month_sin": 86.0,
+            "month_cos": 72.0,
+            "is_weekend": 4.0,
+            "temperature": 278.0,
+            "humidity": 155.0,
+            "lag_24h": 224.0,
+            "lag_7d": 166.0
+        },
+        "metrics": {
+            "RMSE": 41.065580536121324,
+            "MAE": 24.970519773172878,
+            "MAPE": 24.862738019139783,
+            "Accuracy": 75.13726198086022,
+            "R2": 0.2436852638412509,
+            "Latency_Mean_ms": 0.6573260005097836,
+            "Latency_P95_ms": 0.7834049552911891
+        }
+    }
+}
